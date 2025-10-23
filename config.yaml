@@ -1,0 +1,34 @@
+# Dataset paths
+dataset:
+  root: D:/DeepFake-Detection-Project/data/extracted_frames
+  train_dir: train
+  val_dir: val
+  test_dir: test
+  img_size: 224
+
+# Training
+training:
+  epochs: 30
+  batch_size: 32
+  learning_rate: 0.0001
+  optimizer: adam
+  save_dir: D:/DeepFake-Detection-Project/checkpoints/
+  checkpoint_path: D:/DeepFake-Detection-Project/checkpoints/mobilenetv2_binarynn_best.pth
+  device: cuda
+
+# Model
+model:
+  backbone: mobilenetv2
+  use_binary_head: true
+  pretrained: true
+
+# Logging
+logging:
+  use_wandb: false
+  log_interval: 10
+  checkpoint_interval: 5
+
+# Inference
+inference:
+  threshold: 0.5
+  webcam_index: 0

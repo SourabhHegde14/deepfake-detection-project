@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+*.pth
+*.pt
+
+# Logs and generated files
+logs/
+runs/
+checkpoints/
+data/
+datasets/
+
+# VS Code
+.vscode/
